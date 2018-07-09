@@ -14,7 +14,7 @@ myGUI.fillAlongRow(new ItemStack(Material.DIAMOND, 1), 0, 8);
 myGUI.fillAlongRow(new ItemStack(Material.DIAMOND, 1), 18, 26);
 ```
 
-### `fillAlongColumn`
+### `fillAlongColumn()`
 Allows you to fill a rectangle shape of items in the inventory which is filled by columns.
 
 For this example let's try to just fill the first 2 columns. Remember we're marking the two vertices of the rectangle.
